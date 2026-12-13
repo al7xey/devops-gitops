@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: nginx:1.31.10-alpine
+          image: nginx:devops-nonexistent-15
           imagePullPolicy: IfNotPresent
           command: ["/bin/sh", "-c"]
           args:
@@ -40,4 +40,5 @@ spec:
             limits:
               cpu: "200m"
               memory: "128Mi"
+
 
